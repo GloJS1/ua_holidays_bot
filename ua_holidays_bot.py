@@ -430,7 +430,7 @@ async def build_text_for_date(session: ClientSession, d: date, ox_en: bool, ox_c
         if obs:
             parts.append("📅 Професійні/пам’ятні дні:\n" + "\n".join(f"• {x}" for x in obs))
         else:
-            parts.append("📅 Додаткових свят немає.")
+            parts.append("📅 Профільних свят немає.")
 
     # Вікіпедія (укр)
     wiki = await wiki_observances_uk(session, d)
