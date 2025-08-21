@@ -1,0 +1,24 @@
+# venv
+.venv/
+venv/
+
+# env/secrets
+.env
+*.env
+
+# sqlite
+*.sqlite3
+
+# py cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# editors
+.vscode/
+.idea/
+
+# misc
+.DS_Store
+*.log
